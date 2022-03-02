@@ -2,7 +2,7 @@
 
 Here is the sequence diagram for our application.
 
- ![RIA2_InteractionDiagram](D:\CPNV ES\Trim2\RIA2\RIA2_rekognition_python.wiki\pictures\RIA2_InteractionDiagram.svg)
+ ![RIA2_SequenceDiagram](pictures\RIA2_SequenceDiagram.svg)
 
 If you desire to edit it, simply copy paste the code below into [SequenceDiagram.org](https://sequencediagram.org/)
 
