@@ -1,4 +1,10 @@
-# Image recognition interaction diagram 
+# Image recognition interaction diagram
+
+Here is the interaction diagram for our application.
+
+ ![RIA2_InteractionDiagram](D:\CPNV ES\Trim2\RIA2\RIA2_rekognition_python.wiki\pictures\RIA2_InteractionDiagram.svg)
+
+If you desire to edit it, simply copy paste the code below into [SequenceDiagram.org](https://sequencediagram.org/)
 
 ```
 title Image recognition interaction diagram
